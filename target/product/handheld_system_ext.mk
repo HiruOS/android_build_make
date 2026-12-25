@@ -21,10 +21,11 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/media_system_ext.mk)
 
 # /system_ext packages
+# HiruOS: Launcher3QuickStep da source fora; launcher e o prebuilt nav_fix6
+# Launcher3QuickStepHirumisu (device/samsung/r8q/launcher, gaveta H/V).
 PRODUCT_PACKAGES += \
     AccessibilityMenu \
     AvatarPicker \
-    Launcher3QuickStep \
     Provision \
     Settings \
     StorageManager \
